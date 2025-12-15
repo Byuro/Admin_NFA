@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Employee Attendance</title>
+<link rel="stylesheet" href="css/attendance.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h2>Employee Attendance</h2>
+            <button class="action-btn">Action</button>
+        </header>
+
+        <!-- STATS -->
+        <section class="stats">
+            <div class="card">
+                <p>Present Workforce</p>
+                <h3>150</h3>
+                <span class="green">+12% Compared to last month</span>
+            </div>
+            <div class="card">
+                <p>Absent Workforce</p>
+                <h3>27</h3>
+                <span class="green">+8% Compared to last month</span>
+            </div>
+            <div class="card">
+                <p>On Leave</p>
+                <h3>15</h3>
+                <span class="green">+5% Compared to last month</span>
+            </div>
+        </section>
+
+        <!-- TABLE -->
+        <section class="table-card">
+            <div class="table-header">
+                <h3>Attendance</h3>
+                
+            </div>
+
+            <table>
+                <thead>
+                    <!-- Top-level header -->
+                    <tr>
+                        <th rowspan="2">Month</th>
+                        <th colspan="2">Earned</th>
+                        <th colspan="2">Utilized</th>
+                        <th rowspan="2">Balance End</th>
+                        <th rowspan="2">Actions</th>
+                    </tr>
+                    <!-- Sub-header -->
+                    <tr>
+                        <th>HRS</th>
+                        <th>DATE</th>
+                        <th>HRS</th>
+                        <th>DATE</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>June 2024</td>
+                        <td>5.82</td>
+                        <td>6/29</td>
+                        <td></td>
+                        <td></td>
+                        <td>6.895</td>
+                        <td><button class="actions-btn">&#8942;</button></td>
+                    </tr>
+                    <tr>
+                        <td>July 2024</td>
+                        <td>10.155</td>
+                        <td>7/7,14</td>
+                        <td></td>
+                        <td></td>
+                        <td>13.05</td>
+                        <td><button class="actions-btn">&#8942;</button></td>
+                    </tr>
+                    <tr>
+                        <td>July 2024</td>
+                        <td></td>
+                        <td></td>
+                        <td>4</td>
+                        <td>7/10(pm)</td>
+                        <td>2.895</td>
+                        <td><button class="actions-btn">&#8942;</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+        </section>
+
+    </main>
+</div>
+
+<script src="js/attendance.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Attendance Dashboard</title>
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/sidemenu.css">
+</head>
+<body>
+<div id="sidebar-container"></div>
+
+<div class="main-content">
+<div class="dashboard">
+
+
+<!-- SUMMARY CARD -->
+<div class="summary-card">
+<div class="summary-left">
+<div class="tabs">
+<span class="active">Today</span>
+<span>This Month</span>
+</div>
+
+
+<div class="stats">
+<div class="stat">
+<h2>117</h2>
+<p>Total Attendance</p>
+</div>
+<div class="stat">
+<h2>28</h2>
+<p>Late</p>
+</div>
+<div class="stat">
+<h2>4</h2>
+<p>Absence</p>
+</div>
+<div class="stat">
+<h2>2</h2>
+<p>On Leave</p>
+</div>
+</div>
+</div>
+
+
+<div class="summary-right">
+<canvas id="attendanceChart"></canvas>
+<ul class="legend">
+<li><span class="on-time"></span> Attend On Time</li>
+<li><span class="late"></span> Late</li>
+<li><span class="absence"></span> Absence</li>
+<li><span class="leave"></span> On Leave</li>
+</ul>
+</div>
+</div>
+
+
+<!-- TABLE -->
+<div class="table-card">
+<h4>Today, 7 Sep, 2020</h4>
+
+
+<table>
+<span>9:00 AM - 6:00 PM</span>
+<span class="badge ontime">On Time</span>
+</div>
+</td>
+<td>8:55 AM</td>
+<td>6:19 PM</td>
+<td>9 Hours</td>
+<td>9 Hours 24 Minutes</td>
+</tr>
+
+
+<tr>
+<td class="member">
+<img src="https://i.pravatar.cc/40?img=2">
+Kevin Peter
+</td>
+<td>
+<div class="shift">
+<span>9:00 AM - 6:00 PM</span>
+<span class="badge ontime">On Time</span>
+</div>
+</td>
+<td>8:30 AM</td>
+<td>6:01 PM</td>
+<td>9 Hours</td>
+<td>4 Hours 02 Minutes</td>
+</tr>
+
+
+<tr>
+<td class="member">
+<img src="https://i.pravatar.cc/40?img=3">
+Brad Kevin
+</td>
+<td>
+<div class="shift">
+<span>9:00 AM - 6:00 PM</span>
+<span class="badge absence">Absence</span>
+</div>
+</td>
+<td>-</td>
+<td>-</td>
+<td>9 Hours</td>
+<td>-</td>
+</tr>
+
+
+<tr>
+<td class="member">
+<img src="https://i.pravatar.cc/40?img=4">
+William Unar
+</td>
+<td>
+<div class="shift">
+<span>9:00 AM - 6:00 PM</span>
+<span class="badge late">Late</span>
+</div>
+</td>
+<td>9:21 AM</td>
+<td>4:17 PM</td>
+<td>9 Hours</td>
+<td>6 Hours 56 Minutes</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</div>
+<script>
+fetch("components/sidebar.html")
+    .then(res => res.text())
+    .then(html => {
+        document.getElementById("sidebar-container").innerHTML = html;
+    });
+</script>
+
+<script src="js/sidemenu.js"></script>
+
+<script src="js/home.js"></script>
+</body>
+</html>

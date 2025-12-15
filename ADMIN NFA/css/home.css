@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    padding: 40px;
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.summary-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.tabs span {
+    margin-right: 20px;
+    color: #999;
+    cursor: pointer;
+}
+
+.tabs .active {
+    color: #20c997;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.stat h2 {
+    color: #2c3e50;
+}
+
+.stat p {
+    color: #888;
+    font-size: 13px;
+}
+.main-content {
+    margin-left: 240px; /* SAME as sidebar width */
+    padding: 30px;
+    transition: margin-left 0.3s ease;
+}
+
+@media (max-width: 900px) {
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+.summary-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.legend {
+    list-style: none;
+    padding: 0;
+}
+
+.legend li {
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.legend span {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.on-time { background: #20c997; }
+.late { background: #f1c40f; }
+.absence { background: #ff6b6b; }
+.leave { background: #5b8cff; }
+
+.table-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.table-card h4 {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding-bottom: 15px;
+    color: #999;
+    font-size: 13px;
+}
+
+td {
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+}
+
+.member {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.member img {
+    border-radius: 50%;
+}
+
+.shift {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #fff;
+}
+
+.badge.ontime { background: #20c997; }
+.badge.late { background: #f1c40f; }
+.badge.absence { background: #ff6b6b; }
